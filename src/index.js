@@ -12,6 +12,10 @@ export default {
       [storePath, '/storefront'],
       [`${storePath}/products/fabric-notebook`, '/product'],
       [`${storePath}/products/embroidered-tote`, '/product'],
+      ['/th/dashboard', '/dashboard'],
+      ['/th/dashboard/products/new', '/product-editor'],
+      ['/th/dashboard/products/notebook/edit', '/product-editor'],
+      ['/th/dashboard/products/bag/edit', '/product-editor'],
     ])
 
     const assetPath = pages.get(url.pathname)

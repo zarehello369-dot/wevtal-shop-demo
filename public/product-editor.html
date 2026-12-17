@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>แก้ไขสินค้า — WEVTAL Shop Preview</title>
+  <link rel="stylesheet" href="/preview.css">
+</head>
+<body class="dashboard-body">
+  <a class="skip" href="#main">ข้ามไปเนื้อหา</a>
+  <div class="preview-note">ตัวอย่างฟอร์มสินค้า · ยังไม่มีการบันทึกข้อมูล · <a href="/th/dashboard">กลับภาพรวม</a></div>
+  <div class="dashboard-shell">
+    <aside class="side" aria-label="เมนูจัดการร้าน"><a class="wordmark" href="/th/dashboard"><img src="/assets/wevtal-mark.svg" alt="">WEVTAL <small>Shop</small></a><nav class="side-nav"><a href="/th/dashboard">ภาพรวม</a><a class="active" href="/th/dashboard/products/new" aria-current="page">สินค้า</a><a href="/th/user/baankhongkwan">ดูหน้าร้าน</a></nav><div class="side-bottom">ร้านตัวอย่าง · Starter</div></aside>
+    <div class="dash-main"><header class="dash-top"><strong>บ้านของขวัญ</strong><span class="account">บัญชีเจ้าของร้าน · ตัวอย่าง</span></header>
+      <main class="dash-content" id="main">
+        <div class="dash-heading"><div><a class="eyebrow" href="/th/dashboard#products">← กลับรายการสินค้า</a><h1 id="editor-title">แก้ไขสินค้า</h1><p>ตัวอย่างหน้าจอสำหรับลงสินค้าจากมือถือหรือคอมพิวเตอร์</p></div></div>
+        <div class="editor-grid">
+          <section class="panel" aria-labelledby="details-title">
+            <h2 id="details-title">รายละเอียดสินค้า</h2>
+            <div class="form-field"><label for="name">ชื่อสินค้า</label><input id="name" value="สมุดปกผ้า ปักชื่อ"></div>
+            <div class="form-field"><label for="description">รายละเอียด</label><textarea id="description">สมุดปกผ้าสำหรับมอบเป็นของขวัญ เลือกชื่อและรายละเอียดที่อยากให้ร้านทำได้</textarea></div>
+            <div class="form-field"><label for="category">หมวดหมู่</label><select id="category"><option>ของขวัญสั่งทำ</option><option>อื่น ๆ</option></select></div>
+            <div class="form-field"><label for="price-mode">รูปแบบราคา</label><select id="price-mode"><option>ราคาเริ่มต้น</option><option>ราคาคงที่</option><option>สอบถามราคา</option></select></div>
+            <div class="form-field" id="price-field"><label for="price">ราคาเริ่มต้น (บาท)</label><input id="price" type="number" min="0" value="390"></div>
+            <div class="form-field"><label for="lead-time">ระยะเวลาทำ</label><input id="lead-time" value="สอบถามร้านก่อนสั่งซื้อ"></div>
+            <div class="editor-actions"><button class="btn" id="save-label" type="button" disabled>บันทึกสินค้าเมื่อเปิดระบบ</button><a class="btn secondary" id="product-preview-link" href="/th/user/baankhongkwan/products/fabric-notebook">ดูหน้าสินค้าตัวอย่าง</a></div>
+          </section>
+          <section class="panel" aria-labelledby="image-title"><h2 id="image-title">รูปภาพสินค้า</h2><img class="editor-photo" id="editor-image" src="/assets/notebook.png" alt="รูปตัวอย่างสมุดปกผ้าสีเขียว"><p class="muted" id="image-help">ภาพตัวอย่างสำหรับตรวจตำแหน่งรูปและข้อความ เมื่อเปิดระบบจะมีการอัปโหลดรูปจริง</p></section>
+        </div>
+      </main>
+    </div>
+  </div>
+  <nav class="mobile-tabs" aria-label="เมนูมือถือ"><a href="/th/dashboard">ภาพรวม</a><a class="active" href="/th/dashboard/products/new" aria-current="page">สินค้า</a><a href="/th/user/baankhongkwan">หน้าร้าน</a></nav>
+  <script>
+    const params = new URLSearchParams(location.search);
+    const mode = location.pathname.endsWith('/new') ? 'new' : null;
+    const item = location.pathname.includes('/bag/') ? 'bag' : 'notebook';
+    const title = document.getElementById('editor-title');
+    const image = document.getElementById('editor-image');
+    const previewLink = document.getElementById('product-preview-link');
+    const priceMode = document.getElementById('price-mode');
+    const priceField = document.getElementById('price-field');
+
+    if (item === 'bag') {
+      document.getElementById('name').value = 'ถุงผ้าปักลาย';
+      document.getElementById('description').value = 'ถุงผ้าปักลายสำหรับของขวัญหรือของชำร่วย เลือกลายและจำนวนแล้วสอบถามรายละเอียดกับร้าน';
+      priceMode.value = 'สอบถามราคา';
+      document.getElementById('price').value = '';
+      priceField.hidden = true;
+      image.src = '/assets/tote.png';
+      image.alt = 'รูปตัวอย่างถุงผ้าสีครีมปักลาย';
+      previewLink.href = '/th/user/baankhongkwan/products/embroidered-tote';
+    }
+
+    if (mode === 'new') {
+      title.textContent = 'เพิ่มสินค้า';
+      document.title = 'เพิ่มสินค้า — WEVTAL Shop Preview';
+      document.getElementById('name').value = '';
+      document.getElementById('description').value = '';
+      document.getElementById('price').value = '';
+      document.getElementById('lead-time').value = '';
+      image.hidden = true;
+      document.getElementById('image-help').textContent = 'เมื่อเปิดระบบ จะเพิ่มรูปภาพสินค้าได้จากที่นี่';
+      previewLink.hidden = true;
+    }
+
+    priceMode.addEventListener('change', () => {
+      priceField.hidden = priceMode.value === 'สอบถามราคา';
+      priceField.querySelector('label').textContent = priceMode.value === 'ราคาคงที่' ? 'ราคา (บาท)' : 'ราคาเริ่มต้น (บาท)';
+    });
+  </script>
+</body>
+</html>
+

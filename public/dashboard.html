@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>แดชบอร์ดร้านค้า — WEVTAL Shop Preview</title>
+  <link rel="stylesheet" href="/preview.css">
+</head>
+<body class="dashboard-body">
+  <a class="skip" href="#main">ข้ามไปเนื้อหา</a>
+  <div class="preview-note">ตัวอย่างหน้าจอออกแบบ · ข้อมูลร้านและสินค้าเป็นข้อมูลสมมติ · <a href="/th/dashboard">แดชบอร์ดตัวอย่าง</a></div>
+  <div class="dashboard-shell">
+    <aside class="side" aria-label="เมนูจัดการร้าน">
+      <a class="wordmark" href="/th/dashboard"><img src="/assets/wevtal-mark.svg" alt="">WEVTAL <small>Shop</small></a>
+      <nav class="side-nav">
+        <a class="active" href="/th/dashboard" aria-current="page">ภาพรวม</a>
+        <a href="#products">สินค้า</a>
+        <a href="/th/user/baankhongkwan">ดูหน้าร้าน</a>
+        <a href="#usage">แพ็กเกจและโควตา</a>
+      </nav>
+      <div class="side-bottom">ร้านตัวอย่าง · Starter</div>
+    </aside>
+    <div class="dash-main">
+      <header class="dash-top"><strong>บ้านของขวัญ</strong><span class="account">บัญชีเจ้าของร้าน · ตัวอย่าง</span></header>
+      <main class="dash-content" id="main">
+        <div class="dash-heading">
+          <div><h1>ภาพรวมร้านค้า</h1><p>จัดการหน้าร้านและสินค้าที่ลูกค้าจะเห็น</p></div>
+          <a class="btn" href="/th/dashboard/products/new">เพิ่มสินค้า</a>
+        </div>
+        <section class="status-panel" aria-labelledby="publish-title">
+          <div><h2 id="publish-title"><span class="status-dot" aria-hidden="true"></span>หน้าร้านเผยแพร่แล้ว</h2><p>ลูกค้าเปิดดูสินค้าจากลิงก์หน้าร้านได้</p></div>
+          <a class="btn" href="/th/user/baankhongkwan">ดูหน้าร้านตัวอย่าง ↗</a>
+        </section>
+        <div class="dash-grid">
+          <section class="panel" id="products" aria-labelledby="products-title">
+            <div class="panel-head"><div><h2 id="products-title">สินค้าของร้าน</h2><span class="eyebrow">2 รายการในตัวอย่าง · กดสินค้าเพื่อแก้ไข</span></div></div>
+            <a class="product-row product-row-link" href="/th/dashboard/products/notebook/edit" aria-label="แก้ไข สมุดปกผ้า ปักชื่อ"><img src="/assets/notebook.png" alt=""><div><strong>สมุดปกผ้า ปักชื่อ</strong><small>เผยแพร่ · ของขวัญสั่งทำ</small></div><span class="row-price">เริ่มต้น 390 บาท</span></a>
+            <a class="product-row product-row-link" href="/th/dashboard/products/bag/edit" aria-label="แก้ไข ถุงผ้าปักลาย"><img src="/assets/tote.png" alt=""><div><strong>ถุงผ้าปักลาย</strong><small>เผยแพร่ · ของขวัญสั่งทำ</small></div><span class="row-price">สอบถามราคา</span></a>
+          </section>
+          <section class="panel" id="usage" aria-labelledby="usage-title">
+            <h2 id="usage-title">Starter</h2><span class="eyebrow">โควตาแพ็กเกจรายเดือน</span>
+            <div class="quota"><div class="quota-label"><span>สินค้า</span><strong>2 / 100 รายการ</strong></div><div class="track" role="meter" aria-label="ใช้สินค้า 2 จาก 100 รายการ" aria-valuemin="0" aria-valuemax="100" aria-valuenow="2"><span style="width:2%"></span></div></div>
+            <div class="quota"><div class="quota-label"><span>พื้นที่รูปภาพ</span><strong>8 / 500 MB</strong></div><div class="track" role="meter" aria-label="ใช้พื้นที่รูปภาพ 8 จาก 500 เมกะไบต์" aria-valuemin="0" aria-valuemax="500" aria-valuenow="8"><span style="width:1.6%"></span></div></div>
+            <p class="help-text">ตัวเลขนี้เป็นตัวอย่างเพื่อแสดงหน้าจอ ยังไม่มีการเชื่อมต่อข้อมูลการใช้งานจริง</p>
+          </section>
+        </div>
+      </main>
+    </div>
+  </div>
+  <nav class="mobile-tabs" aria-label="เมนูมือถือ"><a class="active" href="/th/dashboard" aria-current="page">ภาพรวม</a><a href="#products">สินค้า</a><a href="/th/user/baankhongkwan">หน้าร้าน</a><a href="#usage">แพ็กเกจ</a></nav>
+</body>
+</html>
+
