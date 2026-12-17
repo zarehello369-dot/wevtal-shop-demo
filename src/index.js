@@ -9,9 +9,9 @@ export default {
     }
 
     const pages = new Map([
-      [storePath, '/storefront.html'],
-      [`${storePath}/products/fabric-notebook`, '/product.html'],
-      [`${storePath}/products/embroidered-tote`, '/product.html'],
+      [storePath, '/storefront'],
+      [`${storePath}/products/fabric-notebook`, '/product'],
+      [`${storePath}/products/embroidered-tote`, '/product'],
     ])
 
     const assetPath = pages.get(url.pathname)
