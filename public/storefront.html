@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>บ้านของขวัญ — ตัวอย่างหน้าร้าน WEVTAL Shop</title>
+  <meta name="description" content="ตัวอย่างหน้าร้านของขวัญสั่งทำสำหรับตรวจงานออกแบบ WEVTAL Shop">
+  <link rel="stylesheet" href="/preview.css">
+</head>
+<body class="store-body">
+  <a class="skip" href="#main">ข้ามไปเนื้อหา</a>
+  <div class="preview-note">ร้านและสินค้าในหน้านี้เป็นตัวอย่างสมมติ</div>
+  <header class="store-top"><div class="page-width store-top-inner"><a class="store-logo" href="/th/user/baankhongkwan">บ้านของ<span>ขวัญ</span></a><nav class="store-nav" aria-label="เมนูหน้าร้าน"><a href="#products">สินค้า</a><a href="#about">เกี่ยวกับร้าน</a><a class="line-link" href="#contact">ติดต่อร้าน</a></nav></div></header>
+  <main id="main">
+    <section class="page-width store-hero"><div><h1>ของขวัญที่มี<br>เรื่องราวของคุณ</h1><p>เลือกชิ้นที่ชอบ แล้วคุยรายละเอียดชื่อ สี และจำนวนกับร้านผ่าน LINE</p><a class="btn" href="#products">เลือกดูสินค้า</a></div><img src="/assets/notebook.png" alt="สมุดปกผ้าสีเขียวสำหรับสั่งทำเป็นของขวัญ"></section>
+    <section class="page-width store-section" id="products"><h2>สินค้าของร้าน</h2><p class="intro">ดูรายละเอียดก่อนส่งข้อความถามร้าน</p>
+      <div class="filters" role="group" aria-label="หมวดหมู่สินค้า"><button class="filter" type="button" aria-pressed="true" data-filter="all">ทั้งหมด</button><button class="filter" type="button" aria-pressed="false" data-filter="notebook">สมุด</button><button class="filter" type="button" aria-pressed="false" data-filter="bag">กระเป๋าผ้า</button></div>
+      <div class="catalog"><article class="item" data-category="notebook"><a href="/th/user/baankhongkwan/products/fabric-notebook"><img src="/assets/notebook.png" alt="สมุดปกผ้าสีเขียวพร้อมป้ายเย็บ"><h3>สมุดปกผ้า ปักชื่อ</h3></a><p>เริ่มต้น 390 บาท</p></article><article class="item" data-category="bag"><a href="/th/user/baankhongkwan/products/embroidered-tote"><img src="/assets/tote.png" alt="ถุงผ้าสีครีมปักลายพฤกษา"><h3>ถุงผ้าปักลาย</h3></a><p>สอบถามราคา</p></article></div>
+    </section>
+    <section class="page-width" id="about" style="padding-bottom:70px"><h2>เกี่ยวกับร้าน</h2><p class="muted">ตัวอย่างร้านของขวัญสั่งทำที่ให้ลูกค้าเลือกแบบและพูดคุยรายละเอียดก่อนสั่งซื้อ</p></section>
+    <section class="page-width" id="contact" style="padding-bottom:70px"><h2>ติดต่อร้าน</h2><p class="muted">ปุ่ม LINE จะเชื่อมกับบัญชีร้านจริงเมื่อสร้างหน้าร้าน</p></section>
+  </main>
+  <footer class="store-footer"><div class="page-width"><span>บ้านของขวัญ · หน้าร้านตัวอย่าง</span><span>สร้างด้วย WEVTAL Shop</span></div></footer>
+  <a class="mobile-contact" href="#contact">ติดต่อร้านทาง LINE</a>
+  <script>
+    const filters = document.querySelectorAll('[data-filter]');
+    const products = document.querySelectorAll('[data-category]');
+    filters.forEach((filter) => filter.addEventListener('click', () => {
+      const category = filter.dataset.filter;
+      filters.forEach((button) => button.setAttribute('aria-pressed', String(button === filter)));
+      products.forEach((product) => { product.hidden = category !== 'all' && product.dataset.category !== category; });
+    }));
+  </script>
+</body>
+</html>
+

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>รายละเอียดสินค้า — บ้านของขวัญ</title>
+  <link rel="stylesheet" href="/preview.css">
+</head>
+<body class="store-body">
+  <a class="skip" href="#main">ข้ามไปเนื้อหา</a>
+  <div class="preview-note">หน้ารายละเอียดสินค้าตัวอย่าง · <a href="/th/user/baankhongkwan">กลับหน้าร้าน</a></div>
+  <header class="store-top"><div class="page-width store-top-inner"><a class="store-logo" href="/th/user/baankhongkwan">บ้านของ<span>ขวัญ</span></a><nav class="store-nav" aria-label="เมนูหน้าร้าน"><a href="/th/user/baankhongkwan#products">สินค้าทั้งหมด</a></nav></div></header>
+  <main class="page-width" id="main"><div class="breadcrumb"><a href="/th/user/baankhongkwan#products">สินค้าทั้งหมด</a> / <span id="crumb-name">สมุดปกผ้า ปักชื่อ</span></div>
+    <article class="detail"><img class="detail-image" id="product-image" src="/assets/notebook.png" alt="สมุดปกผ้าสีเขียวพร้อมป้ายเย็บ"><div><h1 id="product-name">สมุดปกผ้า ปักชื่อ</h1><div class="price" id="product-price">เริ่มต้น 390 บาท</div><p id="product-description">สมุดปกผ้าสำหรับมอบเป็นของขวัญ เลือกชื่อและรายละเอียดที่อยากให้ร้านทำได้โดยสอบถามผ่าน LINE</p><dl><div><dt>การสั่งทำ</dt><dd>พูดคุยรายละเอียดก่อนยืนยัน</dd></div><div><dt>ราคา</dt><dd id="price-note">ขึ้นอยู่กับรายละเอียดที่เลือก</dd></div></dl><a class="btn" href="#contact">สอบถามสินค้านี้ทาง LINE</a><p class="help-text" id="contact">ตัวอย่างปุ่มติดต่อ เมื่อเปิดร้านจริงจะใช้ LINE OA ที่เจ้าของร้านตั้งค่าไว้</p></div></article>
+  </main>
+  <footer class="store-footer"><div class="page-width"><span>บ้านของขวัญ · หน้าร้านตัวอย่าง</span><span>สร้างด้วย WEVTAL Shop</span></div></footer>
+  <a class="mobile-contact" href="#contact">สอบถามสินค้านี้ทาง LINE</a>
+  <script>
+    if (location.pathname.endsWith('/embroidered-tote')) {
+      document.title = 'ถุงผ้าปักลาย — บ้านของขวัญ';
+      document.getElementById('crumb-name').textContent = 'ถุงผ้าปักลาย';
+      document.getElementById('product-name').textContent = 'ถุงผ้าปักลาย';
+      document.getElementById('product-price').textContent = 'สอบถามราคา';
+      document.getElementById('product-description').textContent = 'ถุงผ้าปักลายสำหรับของขวัญหรือของชำร่วย เลือกลายและจำนวนแล้วสอบถามรายละเอียดกับร้าน';
+      document.getElementById('price-note').textContent = 'สอบถามตามจำนวนและรายละเอียด';
+      const image = document.getElementById('product-image');
+      image.src = '/assets/tote.png';
+      image.alt = 'ถุงผ้าสีครีมปักลายพฤกษา';
+    }
+  </script>
+</body>
+</html>
+
